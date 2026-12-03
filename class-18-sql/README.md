@@ -36,4 +36,6 @@ Select:
     select specific col,.. from table_name;
 Update:
     update table_name set column_name = value where condition;
+Delete:
+    delete from table_name where condition;
 ```
